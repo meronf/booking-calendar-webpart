@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "booking-calendar-webpart-client-side-solution",
+    "id": "ca5920b7-af0f-4141-8cb6-c43b475a9f71",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "booking-calendar-webpart description"
+      },
+      "longDescription": {
+        "default": "booking-calendar-webpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "booking-calendar-webpart Feature",
+        "description": "The feature that activates elements of the booking-calendar-webpart solution.",
+        "id": "d73e8c79-8ddb-4508-8936-4d132bd3419f",
+        "version": "1.0.0.1"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/booking-calendar-webpart.sppkg"
+  }
+}
+

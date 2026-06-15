@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.17.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "booking-calendar-webpart",
+    "libraryId": "ca5920b7-af0f-4141-8cb6-c43b475a9f71",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "booking-calendar-webpart",
+    "solutionShortDescription": "booking-calendar-webpart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
